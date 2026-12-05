@@ -1,23 +1,36 @@
-Identify Phishing Emails
+Phishing Email Analysis
 
-Objective
+1. What I Did
 
-To identify phishing emails by analysing five sample emails.
+- Created five sample email files using Kali Linux.
+- Checked emails for suspicious words.
+- Analysed possible phishing warning signs.
+- Created an analysis report.
 
-Tools Used
+2. How It Works
+
+- Stores sample emails in text files.
+- Uses the Linux grep command to search suspicious keywords.
+- Displays matching words in the terminal.
+- Helps identify emails that need further investigation.
+
+3. What I Learned
+
+- Basic Kali Linux commands.
+- Creating and editing files using Nano.
+- Using grep to search text.
+- Identifying common phishing warning signs.
+- Writing a cybersecurity analysis report.
+- Using GitHub to store project files.
+
+4. Tools Used
 
 - Oracle VirtualBox
 - Kali Linux
-- Nano Editor
 - Terminal
+- Nano Editor
+- GitHub
 
-Activities Performed
+5. Conclusion
 
-1. Created five sample email files.
-2. Checked suspicious email wording.
-3. Identified possible phishing indicators.
-4. Prepared an analysis report.
-
-Learning Outcome
-
-Learned to recognise suspicious emails, unsafe links and phishing warning signs.
+I gained practical knowledge of basic phishing email analysis and cybersecurity awareness.

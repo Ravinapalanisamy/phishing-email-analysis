@@ -1,0 +1,5 @@
+From: unknown@example.net
+Subject: You won a prize!
+
+You have won a free gift.
+Provide your personal details to claim it

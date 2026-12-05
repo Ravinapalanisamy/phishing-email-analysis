@@ -1,0 +1,5 @@
+From: support@paypa1-security.example
+Subject: Your account is suspended
+
+Your account is suspended.
+Click here immediately to restore access.

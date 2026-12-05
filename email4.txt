@@ -1,0 +1,5 @@
+From: hr@example-company.com
+Subject: Salary Update
+
+Your salary information is available.
+Please check the attached document.

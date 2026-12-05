@@ -1,0 +1,6 @@
+From: security@example-bank.com
+To: user@example.com
+Subject: Urgent Account Verification
+
+Your account needs verification.
+Please verify your account immediately.

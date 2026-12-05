@@ -1,0 +1,25 @@
+PHISHING EMAIL ANALYSIS REPORT
+
+Email 1:
+Red flags: Urgent verification request.
+Risk: Suspicious.
+
+Email 2:
+Red flags: Account suspension and immediate action.
+Risk: Suspicious.
+
+Email 3:
+Red flags: Prize offer and request for personal details.
+Risk: Suspicious.
+
+Email 4:
+Red flags: Unexpected attachment.
+Risk: Needs verification.
+
+Email 5:
+Red flags: Password expiry warning.
+Risk: Needs verification.
+
+Conclusion:
+Analysed five sample emails and identified
+possible phishing indicators.
